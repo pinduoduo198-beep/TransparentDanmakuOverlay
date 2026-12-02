@@ -1,0 +1,41 @@
+透明弹幕姬 便携版
+===================
+
+使用方法
+--------
+1. 先解压全部文件，不要直接在压缩包里运行。
+2. 双击“启动弹幕姬.cmd”或 DanmakuOverlay.exe。
+3. 首次启动时，粘贴自己的完整弹幕姬网址（http:// 或 https:// 开头），点击“启动透明弹幕姬”。
+4. 网址会保存在本机程序目录的 danmaku-url.txt 中，下次启动无需再次输入。
+
+快捷键
+------
+Ctrl + Alt + D       在“透明悬浮”和“调整窗口”之间切换
+Ctrl + Alt + ↑       放大弹幕内容，每次 10%
+Ctrl + Alt + ↓       缩小弹幕内容，每次 10%
+Ctrl + Shift + R     强制恢复为右侧可调整的浮动窗口
+Ctrl + Alt + Q       关闭弹幕姬
+
+调整模式
+--------
+顶部栏：按住并拖动，可移动窗口。
+底部栏：按住并拖动，可调整窗口大小。
+调整完成后按 Ctrl + Alt + D 恢复透明悬浮和鼠标穿透。
+
+更换网址
+--------
+1. 按 Ctrl + Alt + Q 关闭弹幕姬。
+2. 删除程序目录中的 danmaku-url.txt。
+3. 再次启动，输入新的网址。
+
+运行环境
+--------
+Windows 10 / 11，64 位系统。
+需要 Microsoft Edge WebView2 Runtime；多数 Windows 11 电脑已预装。
+若提示 WebView2 初始化失败，请从微软官网安装 WebView2 Runtime：
+https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/
+
+注意事项
+--------
+请保持 DanmakuOverlay.exe、两个 Microsoft.Web.WebView2 DLL 和 WebView2Loader.dll 在同一目录。
+弹幕姬网址可能包含私人房间密钥，请勿把你自己生成的 danmaku-url.txt 分享给他人。

@@ -1,0 +1,23 @@
+# 私人网址与本机状态，绝不提交
+danmaku-url.txt
+overlay-status.json
+webview2-profile/
+*.log
+
+# 构建与下载缓存
+.packages/
+artifacts/
+release/
+
+# Visual Studio / Rider / VS Code 本机文件
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.cache
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
